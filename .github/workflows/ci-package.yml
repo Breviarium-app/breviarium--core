@@ -49,6 +49,25 @@ jobs:
       - name: Build package 📦
         run: pnpm run build
 
+      # The texts are published with the version just bumped above, so the dataset on R2, the npm
+      # package and the texts bundled in it all share one version. Skipped until R2 is configured
+      # (see docs/ota-dataset.md), and nothing is uploaded when the texts did not change.
+      - name: Build texts dataset 📚
+        id: dataset
+        if: ${{ vars.R2_BUCKET != '' }}
+        run: pnpm run dataset:build
+        env:
+          DATASET_BASE_URL: ${{ vars.DATASET_BASE_URL }}
+
+      - name: Upload texts dataset to R2 ☁️
+        if: ${{ vars.R2_BUCKET != '' && steps.dataset.outputs.changed == 'true' }}
+        run: ./scripts/publish-dataset.sh dist-dataset
+        env:
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
+          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+
       - name: Publish package 🚀
         run: pnpm publish --access public
         env:

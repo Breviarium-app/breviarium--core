@@ -1,0 +1,60 @@
+name: Republish texts dataset (R2, manual)
+
+# The texts are normally published by ci-package.yml together with each npm release, with the same
+# version. Use this only to republish by hand (e.g. after fixing the R2 setup). It publishes the
+# version currently in package.json; "force" is needed if the live manifest already has the same
+# texts. See docs/ota-dataset.md.
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Publish even if the content is unchanged or the live version is newer'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-dataset
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository 👋🏼
+        uses: actions/checkout@v4
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9.14.2
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'pnpm'
+
+      - name: Install dependencies 🔨
+        run: pnpm install --frozen-lockfile
+
+      - name: Run tests 🧪
+        run: pnpm run test -- --run
+
+      - name: Build dataset release 📦
+        id: build
+        run: pnpm run dataset:build
+        env:
+          DATASET_BASE_URL: ${{ vars.DATASET_BASE_URL }}
+          DATASET_FORCE: ${{ inputs.force && 'true' || 'false' }}
+
+      - name: Upload to R2 ☁️
+        if: steps.build.outputs.changed == 'true'
+        run: ./scripts/publish-dataset.sh dist-dataset
+        env:
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
+          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
