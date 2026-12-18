@@ -24,14 +24,21 @@ export type {
     OfficiumSchemaOutput,
     VesperaeSchemaOutput,
 };
-import {loadBundledDataset} from "@/dataset/bundled.ts";
+import {loadBundledDataset, loadBundledFile} from "@/dataset/bundled.ts";
+import {BUNDLED_DATASET_INFO} from "@/dataset/bundled-info.ts";
+import {compareVersions, computeContentHash, datasetUrls, parseManifest, sha256Hex} from "@/dataset/manifest.ts";
 import {DATASET_SCHEMA_VERSION, type Dataset} from "@/dataset/types.ts";
 import {COMMONS_TABLES, DATASET_FILE_PATHS, loadDataset} from "@/dataset/files.ts";
 import {searchDay} from "@/prayers/romcal.ts";
 import {getCycle, getHexLiturgicalColor, getLiturgyBookNumber, getSalteryWeek} from "@/prayers/utils.ts";
 
-export {DATASET_SCHEMA_VERSION, DATASET_FILE_PATHS, COMMONS_TABLES, loadDataset, loadBundledDataset};
+export {
+    DATASET_SCHEMA_VERSION, DATASET_FILE_PATHS, COMMONS_TABLES, BUNDLED_DATASET_INFO,
+    loadDataset, loadBundledDataset, loadBundledFile,
+    parseManifest, computeContentHash, sha256Hex, datasetUrls, compareVersions,
+};
 export type {Dataset};
+export type {DatasetManifest, DatasetManifestFile, BundledDatasetInfo} from "@/dataset/manifest.ts";
 export type {DatasetFileReader} from "@/dataset/types.ts";
 
 export interface BreviariumOptions {

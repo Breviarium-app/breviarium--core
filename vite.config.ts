@@ -1,9 +1,13 @@
 import {defineConfig} from "vite";
 import dts from "vite-plugin-dts";
 import path, {resolve} from 'path';
+import {bundledInfo} from "./scripts/dataset-info.ts";
 
 
-export default defineConfig({
+export default defineConfig(async () => ({
+    define: {
+        __BUNDLED_DATASET_INFO__: JSON.stringify(await bundledInfo()),
+    },
     build: {
         sourcemap: true,
         lib: {
@@ -29,4 +33,4 @@ export default defineConfig({
             romcal: resolve(__dirname, 'node_modules/romcal/rites/roman1969/dist/esm/romcal.js'),
         },
     },
-});
+}));

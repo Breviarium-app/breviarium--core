@@ -45,14 +45,16 @@ const BUNDLED_FILES: Record<string, () => Promise<unknown>> = {
     "es/commons/titulo_hora_liturgica.json": () => import("@/prayers/db/es/commons/titulo_hora_liturgica.json"),
 };
 
+/** Reads one bundled file by its dataset path (see DATASET_FILE_PATHS). */
+export function loadBundledFile(path: string): Promise<unknown> {
+    const loader = BUNDLED_FILES[path];
+    return loader ? loader() : Promise.reject(new Error(`No bundled file for "${path}"`));
+}
+
 let bundled: Promise<Dataset> | undefined;
 
 export function loadBundledDataset(): Promise<Dataset> {
-    bundled ??= loadDataset(path => {
-        const loader = BUNDLED_FILES[path];
-        if (!loader) return Promise.reject(new Error(`No bundled file for "${path}"`));
-        return loader();
-    }).catch(e => {
+    bundled ??= loadDataset(loadBundledFile).catch(e => {
         bundled = undefined; // allow a retry
         throw e;
     });
