@@ -99700,15 +99700,459 @@
     "val": "$℟. $Para que también la vida de Jesús se manifieste en nuestra carne mortal. Aleluya."
   },
   {
-      "id": 70090,
-      "val": "$℟. $Amad a vuestros enemigos, y rezad por los que os persiguen. Así seréis hijos de vuestro Padre que está en el cielo."
-    },
-    {
-      "id": 70091,
-      "val": "$℣. $Sed perfectos, como vuestro Padre celestial es perfecto."
-    },
-    {
-      "id": 70092,
-      "val": "$℟. $Así seréis hijos de vuestro Padre que está en el cielo."
-    }
+    "id": 70090,
+    "val": "$℟. $Amad a vuestros enemigos, y rezad por los que os persiguen. Así seréis hijos de vuestro Padre que está en el cielo."
+  },
+  {
+    "id": 70091,
+    "val": "$℣. $Sed perfectos, como vuestro Padre celestial es perfecto."
+  },
+  {
+    "id": 70092,
+    "val": "$℟. $Así seréis hijos de vuestro Padre que está en el cielo."
+  },
+  {
+    "id": 70093,
+    "val": "$℟. $Ahora vendrá nuestra salvación, el Redentor anunciado por Gabriel y concebido por María; el Señor viene a liberar el hombre perdido, que él mismo había plasmado."
+  },
+  {
+    "id": 70094,
+    "val": "$℣. $Señor, Dios de los ejércitos, restáuranos, haz brillar tu rostro y seremos salvos."
+  },
+  {
+    "id": 70095,
+    "val": "$℟. $El Señor viene a liberar el hombre perdido, que él mismo había plasmado."
+  },
+  {
+    "id": 70096,
+    "val": "$℟. $Exulta, cielo; alégrate, tierra; romped a cantar, montañas. Porque el Señor se compadece de los desamparados."
+  },
+  {
+    "id": 70097,
+    "val": "$℣. $Nuestro redentor se llama el Señor de los ejércitos, el Santo de Israel."
+  },
+  {
+    "id": 70098,
+    "val": "$℟. $Porque el Señor se compadece de los desamparados."
+  },
+  {
+    "id": 70099,
+    "val": "$℟. $Les suscitaré un profeta y pondré mis palabras en su boca; y les dirá todo lo que yo le mande."
+  },
+  {
+    "id": 70100,
+    "val": "$℟. $Yo te he probado en el crisol de la desgracia; por mí, por mí lo hago: porque mi nombre no ha de ser profanado. Y mi gloria no la cedo a nadie."
+  },
+  {
+    "id": 70101,
+    "val": "$℣. $En un arrebato de ira te escondí un instante mi rostro, pero con misericordia eterna te quiero."
+  },
+  {
+    "id": 70102,
+    "val": "$℟. $Y mi gloria no la cedo a nadie."
+  },
+  {
+    "id": 70103,
+    "val": "$℟. $Mirad que vienen días, dice el Señor, en que suscitaré a David un germen justo, que reinará como rey prudente, y practicará el derecho y la justicia en la tierra; y éste es el nombre con que lo llamarán: Señor-nuestra-justicia."
+  },
+  {
+    "id": 70104,
+    "val": "$℣. $En sus días, Judá estará a salvo e Israel habitará seguro."
+  },
+  {
+    "id": 70105,
+    "val": "$℟. $Y éste es el nombre con que lo llamarán: Señor-nuestra-justicia."
+  },
+  {
+    "id": 70106,
+    "val": "$℟. $Exulta, cielo; alégrate, tierra; romped a cantar, montañas, porque vendrá nuestro Señor. Y se compadecerá de los desamparados."
+  },
+  {
+    "id": 70107,
+    "val": "$℟. $Todos los profetas dan testimonio de él; todo el que cree en él, alcanza, por su nombre, el perdón de los pecados. Y todo el que invoque el nombre del Señor se salvará."
+  },
+  {
+    "id": 70108,
+    "val": "$℣. $La promesa es para cuantos llame el Señor Dios nuestro."
+  },
+  {
+    "id": 70109,
+    "val": "$℟. $Y todo el que invoque el nombre del Señor se salvará."
+  },
+  {
+    "id": 70110,
+    "val": "$℟. $¿Es que puede una madre olvidarse de su criatura, no conmoverse por el hijo de sus entrañas? Pues, aunque ella se olvide, yo no te olvidaré, dice el Señor."
+  },
+  {
+    "id": 70111,
+    "val": "$℣. $Si mi padre y mi madre me abandonan, tú, Señor, me recogerás."
+  },
+  {
+    "id": 70112,
+    "val": "$℟. $Pues, aunque ella se olvide, yo no te olvidaré, dice el Señor."
+  },
+  {
+    "id": 70113,
+    "val": "$℟. $Misericordia y verdad se encontrarán: justicia y paz se abrazarán. El Señor esparcirá su bien, y nuestra tierra dará su fruto."
+  },
+  {
+    "id": 70114,
+    "val": "$℣. $Nos indicará sus caminos, y seguiremos sus sendas."
+  },
+  {
+    "id": 70115,
+    "val": "$℟. $El Señor esparcirá su bien, y nuestra tierra dará su fruto."
+  },
+  {
+    "id": 70116,
+    "val": "$℟. $Hazme caso, pueblo mío, dame oído, nación mía. En un momento haré llegar a mi justo, amanecerá como el día mi Salvador."
+  },
+  {
+    "id": 70117,
+    "val": "$℣. $Y entonces volverán los rescatados del Señor, vendrán a Sión con cánticos."
+  },
+  {
+    "id": 70118,
+    "val": "$℟. $En un momento haré llegar a mi justo, amanecerá como el día mi Salvador."
+  },
+  {
+    "id": 70119,
+    "val": "$℟. $Sed perseverantes: veréis la salvación que el Señor obrará por vosotros. Oh Judá y Jerusalén, no temáis: mañana saldréis: el Señor estará con vosotros."
+  },
+  {
+    "id": 70120,
+    "val": "$℣. $Purificaos, hijos de Israel, dice el Señor, y estad preparados."
+  },
+  {
+    "id": 70121,
+    "val": "$℟. $Mañana saldréis: el Señor estará con vosotros."
+  },
+  {
+    "id": 70122,
+    "val": "$℟. $Purificaos, pueblo de Israel, dice el Señor; pues mañana bajará el Señor. Y desviará de vosotros la enfermedad."
+  },
+  {
+    "id": 70123,
+    "val": "$℣. $Mañana quedará borrada la maldad de la tierra, y será nuestro rey el Salvador del mundo."
+  },
+  {
+    "id": 70124,
+    "val": "$℟. $Y desviará de vosotros la enfermedad."
+  },
+  {
+    "id": 70125,
+    "val": "$℟. $Hoy desciende del cielo sobre nosotros la paz verdadera. Hoy los cielos destilan miel por todo el mundo."
+  },
+  {
+    "id": 70126,
+    "val": "$℣. $Amaneció para nosotros el día de una nueva redención, día que fue preparado desde siglos, alegrías sin fin."
+  },
+  {
+    "id": 70127,
+    "val": "$℟. $Hoy los cielos destilan miel por todo el mundo."
+  },
+  {
+    "id": 70128,
+    "val": "$℟. $Hoy, por nosotros, se ha dignado nacer de la Virgen el Rey de los cielos, para restituir al hombre a los reinos celestiales. Se alegra el ejército de los ángeles, porque se ha mostrado la salvación del linaje humano."
+  },
+  {
+    "id": 70129,
+    "val": "$℣. $Gloria a Dios en el cielo, y en la tierra paz a los hombres que ama el Señor."
+  },
+  {
+    "id": 70130,
+    "val": "$℟. $Se alegra el ejército de los ángeles, porque se ha mostrado la salvación del linaje humano."
+  },
+  {
+    "id": 70131,
+    "val": "$℣. $Al verlo los pastores."
+  },
+  {
+    "id": 70132,
+    "val": "$℟. $Contaron lo que les habían dicho de aquel niño."
+  },
+  {
+    "id": 70133,
+    "val": "$℣. $Todo beneficio y todo don perfecto viene de arriba, del Padre de los astros."
+  },
+  {
+    "id": 70134,
+    "val": "$℟. $Que nos ha sacado del dominio de las tinieblas, y nos ha trasladado al reino de su Hijo querido."
+  },
+  {
+    "id": 70135,
+    "val": "$℣. $A los que había escogido, él los predestinó a ser imagen de su Hijo."
+  },
+  {
+    "id": 70136,
+    "val": "$℟. $El Señor da la sabiduría a los sabios y la inteligencia a los inteligentes; Él revela lo profundo y lo escondido; y la luz habita junto a Él."
+  },
+  {
+    "id": 70137,
+    "val": "$℣. $El mismo y único Espíritu obra todo esto, repartiendo a cada uno en particular como Él quiere."
+  },
+  {
+    "id": 70138,
+    "val": "$℟. $Él revela lo profundo y lo escondido; y la luz habita junto a Él."
+  },
+  {
+    "id": 70139,
+    "val": "$℟. $Levántate y resplandece, Jerusalén, pues llega tu luz y la gloria del Señor alborea sobre ti."
+  },
+  {
+    "id": 70140,
+    "val": "$℣. $Caminarán las naciones a tu luz y los reyes al resplandor de tu alborada."
+  },
+  {
+    "id": 70141,
+    "val": "$℟. $Y la gloria del Señor alborea sobre ti."
+  },
+  {
+    "id": 70142,
+    "val": "$℣. $Yo salí de Dios, y aquí estoy; no he venido por mi cuenta, sino que él me envió."
+  },
+  {
+    "id": 70143,
+    "val": "$℟. $Tres son los regalos valiosos que los magos ofrecieron al Señor en este día, y que contienen un simbolismo sagrado: El oro manifiesta su poder regio; el incienso nos lo muestra como el gran sacerdote; la mirra anuncia la sepultura del Señor."
+  },
+  {
+    "id": 70144,
+    "val": "$℣. $Los magos veneraron en la cuna al autor de nuestra salvación, y le ofrecieron, en sus cofres, regalos de un significado simbólico."
+  },
+  {
+    "id": 70145,
+    "val": "$℟. $El oro manifiesta su poder regio; el incienso nos lo muestra como el gran sacerdote; la mirra anuncia la sepultura del Señor."
+  },
+  {
+    "id": 70146,
+    "val": "$℣. $Glorifica al Señor, Jerusalén."
+  },
+  {
+    "id": 70147,
+    "val": "$℟. $Él envía su mensaje a la tierra."
+  },
+  {
+    "id": 70148,
+    "val": "$℟. $Los pueblos verán tu justicia, y los reyes tu gloria. Te pondrán un nombre nuevo pronunciado por la boca del Señor."
+  },
+  {
+    "id": 70149,
+    "val": "$℣. $Serás corona fúlgida en la mano del Señor y diadema real en la palma de tu Dios."
+  },
+  {
+    "id": 70150,
+    "val": "$℟. $He contemplado al Espíritu que bajaba del cielo como una paloma y se posó sobre él. Yo lo he visto, y he dado testimonio de que éste es el Hijo de Dios."
+  },
+  {
+    "id": 70151,
+    "val": "$℣. $El que me envió a bautizar con agua me dijo: «Aquel sobre quien veas bajar el Espíritu y posarse sobre él, ése es el que ha de bautizar con Espíritu Santo.»"
+  },
+  {
+    "id": 70152,
+    "val": "$℟. $Oráculo del Señor, que reúne a los dispersos de Israel, a los extranjeros que se han dado al Señor, para servirlo; los traeré a mi Monte Santo, los alegraré en mi casa de oración."
+  },
+  {
+    "id": 70153,
+    "val": "$℣. $Ha querido Dios dar a conocer las riquezas de gloria con que brilla este misterio entre los gentiles: el misterio de que Cristo está entre nosotros."
+  },
+  {
+    "id": 70154,
+    "val": "$℟. $Los traeré a mi Monte Santo, los alegraré en mi casa de oración."
+  },
+  {
+    "id": 70155,
+    "val": "$℟. $Los magos que venían del oriente se presentaron en Jerusalén, diciendo: ¿Dónde está el Rey de los judíos que ha nacido? Pues vimos su estrella y hemos venido a adorarle."
+  },
+  {
+    "id": 70156,
+    "val": "$℣. $Vimos su estrella en oriente,"
+  },
+  {
+    "id": 70157,
+    "val": "$℟. $Y hemos venido a adorarle."
+  },
+  {
+    "id": 70158,
+    "val": "$℣. $El cielo se abrió sobre él, y se ha dejado oír la voz del Padre."
+  },
+  {
+    "id": 70159,
+    "val": "$℟. $Hoy se abrieron los cielos cuando fue bautizado el Señor en el Jordán, y el Espíritu de Dios bajó sobre él en forma de paloma, y se oyó la voz del Padre que decía: «Éste es mi Hijo amado, en quien tengo mis complacencias.»"
+  },
+  {
+    "id": 70160,
+    "val": "$℣. $El Espíritu Santo descendió sobre él en forma visible, como una paloma, y se dejó oír una voz del cielo:"
+  },
+  {
+    "id": 70161,
+    "val": "$℟. $«Éste es mi Hijo amado, en quien tengo mis complacencias.»"
+  },
+  {
+    "id": 70162,
+    "val": "$℟. $Hoy se ha manifestado Cristo, luz de luz, que Juan bautizó en el Jordán: Nosotros creemos que ha nacido de la virgen María."
+  },
+  {
+    "id": 70163,
+    "val": "$℣. $Se abrieron los cielos y se oyó la voz del Padre."
+  },
+  {
+    "id": 70164,
+    "val": "$℟. $Nosotros creemos que ha nacido de la virgen María."
+  },
+  {
+    "id": 70165,
+    "val": "$℟. $Jesucristo Señor nuestro, nacido de la descendencia de David, sometido a la fragilidad humana, fue, desde su resurrección de entre los muertos, constituido Hijo de Dios con poder, por la acción del Espíritu de santidad."
+  },
+  {
+    "id": 70166,
+    "val": "$℣. $Ya que hemos recibido la justificación por la fe, estamos en paz con Dios, por medio de nuestro Señor Jesucristo."
+  },
+  {
+    "id": 70167,
+    "val": "$℟. $Constituido Hijo de Dios con poder, por la acción del Espíritu de santidad."
+  },
+  {
+    "id": 70168,
+    "val": "$℟. $Dios me ha concedido la gracia de ser ministro de Jesucristo entre los paganos, ejerciendo el oficio sagrado del evangelio de Dios a fin de que los paganos lleguen a ser una oblación agradable, santificada por el Espíritu Santo."
+  },
+  {
+    "id": 70169,
+    "val": "$℣. $Como apóstol de los gentiles hago honor a mi ministerio."
+  },
+  {
+    "id": 70170,
+    "val": "$℟. $A fin de que los paganos lleguen a ser una oblación agradable, santificada por el Espíritu Santo."
+  },
+  {
+    "id": 70171,
+    "val": "$℟. $Después de la creación del mundo, conocemos los atributos invisibles de Dios, aprehendidos mediante las criaturas. Pues, por la magnitud y belleza de las criaturas, se descubre por analogía al que les dio el ser."
+  },
+  {
+    "id": 70172,
+    "val": "$℣. $Eran naturalmente vanos todos los hombres que ignoraban a Dios."
+  },
+  {
+    "id": 70173,
+    "val": "$℟. $Pues, por la magnitud y belleza de las criaturas, se descubre por analogía al que les dio el ser."
+  },
+  {
+    "id": 70174,
+    "val": "$℟. $Sí, necios por naturaleza son todos los hombres que vivían en la ignorancia de Dios y, a partir de las cosas visibles, no fueron capaces de conocer al que es."
+  },
+  {
+    "id": 70175,
+    "val": "$℣. $Se ofuscaron en vanos razonamientos y su mente insensata se entenebreció."
+  },
+  {
+    "id": 70176,
+    "val": "$℟. $Y, a partir de las cosas visibles, no fueron capaces de conocer al que es."
+  },
+  {
+    "id": 70177,
+    "val": "$℟. $¿Es que desprecias tú, hombre, las riquezas de la bondad de Dios, de su paciencia y de su longanimidad, no reconociendo que esta bondad de Dios quiere llevarte al arrepentimiento? Por tu obstinación y por la impenitencia de tu corazón, vas almacenando cólera divina para el día del justo juicio de Dios."
+  },
+  {
+    "id": 70178,
+    "val": "$℣. $Tan grande como su compasión es su escarmiento; cada uno recibirá según sus obras."
+  },
+  {
+    "id": 70179,
+    "val": "$℟. $Vas almacenando cólera divina para el día del justo juicio de Dios."
+  },
+  {
+    "id": 70180,
+    "val": "$℟. $Está escrito: ¡Por mi vida!, dice el Señor, que toda rodilla se doblará ante mí, y toda lengua dará gloria a Dios."
+  },
+  {
+    "id": 70181,
+    "val": "$℣. $Pueblos numerosos y naciones poderosas vendrán a Jerusalén a buscar al Señor de los ejércitos, y a aplacar al Señor."
+  },
+  {
+    "id": 70182,
+    "val": "$℟. $Y toda lengua dará gloria a Dios."
+  },
+  {
+    "id": 70183,
+    "val": "$℟. $La verdadera circuncisión es la del corazón, la que es según el espíritu, no según la letra de la ley. Y merece alabanzas no de los hombres, sino de Dios."
+  },
+  {
+    "id": 70184,
+    "val": "$℣. $El verdadero judío es aquel que lo es en su interior."
+  },
+  {
+    "id": 70185,
+    "val": "$℟. $Y merece alabanzas no de los hombres, sino de Dios."
+  },
+  {
+    "id": 70186,
+    "val": "$℟. $Dios os haga perfectos en toda clase de bienes para cumplir su voluntad, realizando él en vosotros lo que es agradable a sus ojos, por mediación de Jesucristo."
+  },
+  {
+    "id": 70187,
+    "val": "$℣. $Que abra vuestro corazón a su ley y a sus preceptos."
+  },
+  {
+    "id": 70188,
+    "val": "$℟. $Realizando él en vosotros lo que es agradable a sus ojos, por mediación de Jesucristo."
+  },
+  {
+    "id": 70189,
+    "val": "$℟. $Dios observa desde el cielo a los hijos de Adán, para ver si hay alguno sensato que busque a Dios. Todos se extravían igualmente obstinados, no hay uno que obre bien, ni uno solo."
+  },
+  {
+    "id": 70190,
+    "val": "$℣. $Todos pecaron y se hallan privados de la gloria de Dios; así lo dice la Escritura: «No hay justos, ni siquiera hay uno solo.»"
+  },
+  {
+    "id": 70191,
+    "val": "$℟. $Todos se extravían igualmente obstinados, no hay uno que obre bien, ni uno solo."
+  },
+  {
+    "id": 70192,
+    "val": "$℟. $A vosotros, que en otro tiempo fuisteis extraños y enemigos por vuestros pensamientos y malas obras, Cristo os ha reconciliado ahora, por medio de la muerte de su cuerpo de carne, para presentaros santos, inmaculados e irreprensibles delante de él."
+  },
+  {
+    "id": 70193,
+    "val": "$℟. $Somos justificados gratuitamente, mediante la gracia de Cristo, en virtud de la redención realizada en él, a quien Dios ha propuesto como instrumento de propiciación, mediante la fe en su sangre."
+  },
+  {
+    "id": 70194,
+    "val": "$℣. $Siendo aún enemigos, fuimos reconciliados con Dios por la muerte de su Hijo."
+  },
+  {
+    "id": 70195,
+    "val": "$℟. $A quien Dios ha propuesto como instrumento de propiciación, mediante la fe en su sangre."
+  },
+  {
+    "id": 70196,
+    "val": "$℟. $En cualquier circunstancia bendice al Señor Dios, pídele que dirija tus pasos y que todos tus caminos y proyectos lleguen a buen fin."
+  },
+  {
+    "id": 70197,
+    "val": "$℣. $Haz lo que a él le agrada, en verdad y con todas tus fuerzas."
+  },
+  {
+    "id": 70198,
+    "val": "$℟. $Y que todos tus caminos y proyectos lleguen a buen fin."
+  },
+  {
+    "id": 70199,
+    "val": "$℟. $Por la fe, puesto a prueba, ofreció Abraham a Isaac; y ofrecía a su unigénito, a aquel que era el depositario de las promesas; concluyó de todo ello que Dios podía resucitarlo de entre los muertos."
+  },
+  {
+    "id": 70200,
+    "val": "$℣. $Creyó en aquel que da vida a los muertos y llama a la existencia a lo que no es."
+  },
+  {
+    "id": 70201,
+    "val": "$℟. $Ante la promesa divina, Abraham no dudó con incredulidad, más bien, fortalecido en su fe, dio gloria a Dios, plenamente convencido de que poderoso es Dios para cumplir lo que promete."
+  },
+  {
+    "id": 70202,
+    "val": "$℣. $Esperando contra toda esperanza, creyó y fue hecho padre de muchas naciones."
+  },
+  {
+    "id": 70203,
+    "val": "$℟. $Plenamente convencido de que poderoso es Dios para cumplir lo que promete."
+  }
 ]

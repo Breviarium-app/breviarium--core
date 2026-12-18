@@ -707,18 +707,23 @@
     "cycle": "YEAR_B",
     "lecturas": [
       {
+        "ref": 100,
+        "texto": 8028,
+        "type": "ACCLAMATION"
+      },
+      {
         "ref": 3853,
         "texto": 1159,
         "type": "FIRSTLECTURE"
       },
       {
-        "ref": 719,
+        "ref": 329,
         "texto": 67,
         "type": "GOSPEL"
       },
       {
-        "ref": 3854,
-        "texto": 4818,
+        "ref": 8027,
+        "texto": 8027,
         "type": "PSALM"
       },
       {
@@ -775,8 +780,8 @@
     "cycle": "ANY",
     "lecturas": [
       {
-        "ref": 1545,
-        "texto": 1936,
+        "ref": 8026,
+        "texto": 8026,
         "type": "FIRSTLECTURE"
       },
       {
@@ -817,8 +822,8 @@
     "cycle": "ANY",
     "lecturas": [
       {
-        "ref": 986,
-        "texto": 1237,
+        "ref": 8028,
+        "texto": 8029,
         "type": "ALTERNATIVE_FIRSTLECTURE"
       },
       {
@@ -885,36 +890,6 @@
     "cycle": "ANY",
     "lecturas": [
       {
-        "ref": 929,
-        "texto": 1165,
-        "type": "CELEBRATION_ACCLAMATION"
-      },
-      {
-        "ref": 926,
-        "texto": 214,
-        "type": "CELEBRATION_FIRSTLECTURE"
-      },
-      {
-        "ref": 930,
-        "texto": 1166,
-        "type": "CELEBRATION_GOSPEL"
-      },
-      {
-        "ref": 927,
-        "texto": 1163,
-        "type": "CELEBRATION_PSALM"
-      },
-      {
-        "ref": 928,
-        "texto": 1164,
-        "type": "CELEBRATION_SECONDLECTURE"
-      },
-      {
-        "ref": 931,
-        "texto": 1167,
-        "type": "CELEBRATION_SHORT_GOSPEL"
-      },
-      {
         "ref": 923,
         "texto": 1159,
         "type": "FIRSTLECTURE"
@@ -928,6 +903,36 @@
         "ref": 924,
         "texto": 1160,
         "type": "PSALM"
+      },
+      {
+        "ref": 100,
+        "texto": 8033,
+        "type": "VIGIL_ACCLAMATION"
+      },
+      {
+        "ref": 926,
+        "texto": 8030,
+        "type": "VIGIL_FIRSTLECTURE"
+      },
+      {
+        "ref": 930,
+        "texto": 8034,
+        "type": "VIGIL_GOSPEL"
+      },
+      {
+        "ref": 927,
+        "texto": 8031,
+        "type": "VIGIL_PSALM"
+      },
+      {
+        "ref": 928,
+        "texto": 8032,
+        "type": "VIGIL_SECONDLECTURE"
+      },
+      {
+        "ref": 931,
+        "texto": 8035,
+        "type": "VIGIL_SHORT_GOSPEL"
       }
     ]
   },
@@ -4499,18 +4504,18 @@
     "cycle": "ANY",
     "lecturas": [
       {
-        "ref": 3179,
-        "texto": 3975,
+        "ref": 561,
+        "texto": 8044,
         "type": "FIRSTLECTURE"
       },
       {
-        "ref": 3181,
-        "texto": 3977,
+        "ref": 1640,
+        "texto": 8046,
         "type": "GOSPEL"
       },
       {
-        "ref": 3180,
-        "texto": 3976,
+        "ref": 8032,
+        "texto": 8045,
         "type": "PSALM"
       }
     ]
@@ -7942,7 +7947,7 @@
         "type": "ACCLAMATION"
       },
       {
-        "ref": 110,
+        "ref": 100,
         "texto": 137,
         "type": "CELEBRATION_ACCLAMATION"
       },
@@ -7965,6 +7970,36 @@
         "ref": 109,
         "texto": 136,
         "type": "CELEBRATION_SECONDLECTURE"
+      },
+      {
+        "ref": 112,
+        "texto": 8040,
+        "type": "CELEBRATION_SHORT_GOSPEL"
+      },
+      {
+        "ref": 100,
+        "texto": 8038,
+        "type": "DAWN_ACCLAMATION"
+      },
+      {
+        "ref": 8029,
+        "texto": 129,
+        "type": "DAWN_FIRSTLECTURE"
+      },
+      {
+        "ref": 106,
+        "texto": 8039,
+        "type": "DAWN_GOSPEL"
+      },
+      {
+        "ref": 103,
+        "texto": 8036,
+        "type": "DAWN_PSALM"
+      },
+      {
+        "ref": 104,
+        "texto": 8037,
+        "type": "DAWN_SECONDLECTURE"
       },
       {
         "ref": 97,
@@ -12557,6 +12592,11 @@
     "id": "ordinary_time_2_sunday",
     "cycle": "YEAR_B",
     "lecturas": [
+      {
+        "ref": 100,
+        "texto": 8050,
+        "type": "ACCLAMATION"
+      },
       {
         "ref": 2196,
         "texto": 2738,
@@ -17706,7 +17746,8 @@
         "type": "PSALM"
       }
     ]
-  },{
+  },
+  {
     "id": "peter_poveda_and_innocent_of_mary_immaculate_canoura_priests_and_companions_martyrs",
     "cycle": "ANY",
     "lecturas": [
@@ -21966,18 +22007,18 @@
     "cycle": "ANY",
     "lecturas": [
       {
-        "ref": 2243,
-        "texto": 2798,
+        "ref": 1529,
+        "texto": 8047,
         "type": "FIRSTLECTURE"
       },
       {
-        "ref": 2245,
-        "texto": 2800,
+        "ref": 1531,
+        "texto": 8049,
         "type": "GOSPEL"
       },
       {
-        "ref": 2244,
-        "texto": 966,
+        "ref": 8033,
+        "texto": 8048,
         "type": "PSALM"
       }
     ]
@@ -22457,18 +22498,18 @@
     "cycle": "ANY",
     "lecturas": [
       {
-        "ref": 1529,
-        "texto": 1916,
+        "ref": 8030,
+        "texto": 8041,
         "type": "FIRSTLECTURE"
       },
       {
-        "ref": 1531,
-        "texto": 1918,
+        "ref": 1518,
+        "texto": 8043,
         "type": "GOSPEL"
       },
       {
-        "ref": 1530,
-        "texto": 1917,
+        "ref": 8031,
+        "texto": 8042,
         "type": "PSALM"
       }
     ]
