@@ -153,6 +153,21 @@ describe("Breviarium module", () => {
         expect(result.evangelium_lectiones[0].ref).eq('Lc 10, 38-42: _Marta lo recibió. María ha escogido la parte mejor._')
     });
 
+    it("getEvangelium Christmas: the first gospel is unchanged, vigil / dawn / short forms follow", async () => {
+        const breviarium = new Breviarium();
+        const day = await breviarium.getEvangelium(new Date(2026, 11, 25));
+        assert(day !== undefined);
+        const types = day.evangelium_lectiones.map(g => g.type);
+        expect(types[0]).eq('CELEBRATION_GOSPEL');
+        expect(types).to.include.members(['DAWN_GOSPEL', 'GOSPEL']);
+
+        const vigil = await breviarium.getEvangelium(new Date(2026, 11, 24));
+        assert(vigil !== undefined);
+        const vigilTypes = vigil.evangelium_lectiones.map(g => g.type);
+        expect(vigilTypes[0]).eq('GOSPEL');
+        expect(vigilTypes).to.include.members(['VIGIL_GOSPEL', 'VIGIL_SHORT_GOSPEL']);
+    });
+
     it("getEvangelium ANY ok", async () => {
         const breviarium = new Breviarium();
 
