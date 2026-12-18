@@ -49,8 +49,14 @@ jobs:
       - name: Build package 📦
         run: pnpm run build
 
-      # The texts are published with the version just bumped above, so the dataset on R2, the npm
-      # package and the texts bundled in it all share one version. Skipped until R2 is configured
+      - name: Publish package 🚀
+        run: pnpm publish --access public
+        env:
+         NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+
+      # The texts go to R2 only AFTER the npm package was published, with the same version (bumped
+      # above), so the dataset on R2, the npm package and the texts bundled in it share one version
+      # and a failed npm publish never leaves newer texts on R2. Skipped until R2 is configured
       # (see docs/ota-dataset.md), and nothing is uploaded when the texts did not change.
       - name: Build texts dataset 📚
         id: dataset
@@ -67,8 +73,3 @@ jobs:
           R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
           AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-
-      - name: Publish package 🚀
-        run: pnpm publish --access public
-        env:
-         NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

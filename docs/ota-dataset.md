@@ -1,7 +1,8 @@
 # Over-the-air texts (dataset)
 
 The prayer texts are published to Cloudflare R2 together with every npm release (`ci-package.yml`), so the
-apps can download them without a store release.
+apps can download them without a store release. The upload runs as the last steps of that workflow, after `pnpm publish`
+succeeded, so a failed npm publish never leaves newer texts on R2.
 
 ```
 <DATASET_BASE_URL>/v<schema>/manifest.json            short cache (60 s) - the "publish pointer"
